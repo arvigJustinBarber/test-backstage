@@ -1,0 +1,14 @@
+apiVersion: backstage.io/v1alpha1
+kind: Component
+metadata:
+  name: test-backstage
+  description: My application deployed via DevSpace/Helm
+  annotations:
+    # This links the UI to your GitHub Actions
+    github.com/project-slug: arvigJustinBarber/test-backstage
+    # This shows the "Deployments" tab in Backstage
+    backstage.io/kubernetes-id: test-backstage
+spec:
+  type: service
+  lifecycle: production
+  owner: guest
